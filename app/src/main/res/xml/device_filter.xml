@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tüm Epson cihazları (vendor 0x04B8 = 1208) -->
+    <usb-device vendor-id="1208" />
+    <!-- Diğer USB yazıcılar (sınıf 7) -->
+    <usb-device class="7" />
+</resources>

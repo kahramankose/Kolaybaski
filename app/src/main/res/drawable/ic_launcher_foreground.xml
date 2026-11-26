@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kağıt çıkaran sade yazıcı simgesi -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- kağıt -->
+    <path android:fillColor="#FFFFFF" android:pathData="M40,30h28v18h-28z" />
+    <!-- gövde -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M33,46h42a6,6 0,0 1,6 6v16a4,4 0,0 1,-4 4h-4v-8h-38v8h-4a4,4 0,0 1,-4 -4v-16a6,6 0,0 1,6 -6z" />
+    <!-- çıkan kağıt -->
+    <path android:fillColor="#FFFFFF" android:pathData="M39,68h30v12h-30z" />
+    <path android:fillColor="#1F6F5C" android:pathData="M43,72h22v2h-22zM43,76h14v2h-14z" />
+    <!-- ışık -->
+    <path android:fillColor="#7FD6B8" android:pathData="M70,53a2.5,2.5 0,1 1,0 0.01z" />
+</vector>

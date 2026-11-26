@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karanlık modda açılışta beyaz flaş olmasın: pencere arka planı uygulamanın koyu yüzeyiyle aynı -->
+    <style name="Theme.KolayBaski" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141413</item>
+    </style>
+</resources>

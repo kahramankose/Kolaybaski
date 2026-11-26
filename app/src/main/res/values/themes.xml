@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KolayBaski" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FBF9F5</item>
+    </style>
+    <color name="ic_bg">#1F6F5C</color>
+</resources>
